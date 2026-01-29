@@ -133,7 +133,7 @@ export class Home implements OnInit {
       next: (res: any) => {
         console.log('API RESPONSE', res);
 
-        this.products = res.products || [];
+       // this.products = res.products || [];
         console.log('PRODUCTS ARRAY', this.products);
 
         this.cdr.detectChanges(); // 👈 FORCE UI UPDATE
